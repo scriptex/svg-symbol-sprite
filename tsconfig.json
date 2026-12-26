@@ -1,19 +1,15 @@
 {
 	"compilerOptions": {
 		"allowJs": false,
-		"allowSyntheticDefaultImports": true,
-		"alwaysStrict": true,
-		"baseUrl": "./",
 		"checkJs": false,
 		"declaration": false,
 		"emitDecoratorMetadata": true,
-		"esModuleInterop": true,
 		"experimentalDecorators": true,
 		"forceConsistentCasingInFileNames": true,
 		"importHelpers": true,
 		"lib": ["ESNext"],
-		"module": "CommonJS",
-		"moduleResolution": "Node",
+		"module": "nodenext",
+		"moduleResolution": "nodenext",
 		"noEmit": false,
 		"noEmitHelpers": true,
 		"noEmitOnError": true,
@@ -21,7 +17,7 @@
 		"noImplicitAny": true,
 		"noImplicitReturns": true,
 		"noImplicitThis": true,
-		"noStrictGenericChecks": false,
+		"rootDir": "./src",
 		"outDir": "./dist",
 		"pretty": true,
 		"removeComments": false,
@@ -32,9 +28,10 @@
 		"strictFunctionTypes": true,
 		"strictNullChecks": true,
 		"strictPropertyInitialization": true,
-		"target": "ES2019"
+		"target": "esnext",
+		"types": ["node"]
 	},
 	"compileOnSave": false,
-	"include": ["src/index.ts"],
+	"include": ["src/*"],
 	"exclude": ["node_modules"]
 }
